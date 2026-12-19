@@ -1,0 +1,18 @@
+.about {
+  max-width: 800px;
+  margin: 50px auto;
+  padding: 30px;
+  text-align: center;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px #ccc;
+}
+
+.about h1 {
+  color: #1976d2;
+}
+
+.about p {
+  font-size: 17px;
+  line-height: 1.6;
+}
