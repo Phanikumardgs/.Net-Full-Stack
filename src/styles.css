@@ -1,1 +1,40 @@
 /* You can add global styles to this file, and also import other style files */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f4f6f9;
+  font-family: Arial, sans-serif;
+}
+
+.movie-card {
+  border-radius: 12px;
+  transition: transform 0.3s ease;
+}
+
+.movie-card:hover {
+  transform: translateY(-5px);
+}
+
+.movie-poster {
+  height: 280px;
+  width: 100%;
+  object-fit: cover;
+}
+
+.progress {
+  height: 12px;
+}
+
+button {
+  cursor: pointer;
+}
+
+footer {
+  margin-top: 40px;
+}
+
+@media (max-width: 576px) {
+  .movie-poster {
+    height: 250px;
+  }
+}

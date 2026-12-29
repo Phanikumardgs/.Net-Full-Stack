@@ -2,7 +2,8 @@
   "$schema": "./node_modules/@angular/cli/lib/config/schema.json",
   "version": 1,
   "cli": {
-    "packageManager": "npm"
+    "packageManager": "npm",
+    "analytics": "877f2776-cc69-4f9f-ac13-289bc522466d"
   },
   "newProjectRoot": "projects",
   "projects": {
@@ -25,8 +26,10 @@
               }
             ],
             "styles": [
-              "src/styles.css"
-            ]
+  "node_modules/bootstrap/dist/css/bootstrap.min.css",
+  "src/styles.css"
+]
+
           },
           "configurations": {
             "production": {
