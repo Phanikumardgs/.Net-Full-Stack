@@ -1,0 +1,34 @@
+<div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4">
+  <div><p class="text-uppercase small fw-bold text-primary mb-1">Browse catalogue</p><h1 class="fw-bold mb-0">Explore TV Shows</h1></div>
+  <button class="btn btn-outline-secondary" (click)="loadShows()">Refresh shows</button>
+</div>
+
+<form class="card p-3 mb-4" (ngSubmit)="search()">
+  <label for="search" class="form-label fw-semibold">Search by show name</label>
+  <div class="input-group">
+    <input id="search" name="search" class="form-control" [(ngModel)]="searchTerm" placeholder="Try Batman, Friends, Sherlock...">
+    <button class="btn btn-brand" type="submit">Search</button>
+  </div>
+</form>
+
+<div class="card p-3 mb-4">
+  <div class="d-flex justify-content-between align-items-center mb-3"><h5 class="mb-0">Filter shows</h5><button class="btn btn-sm btn-link" (click)="clearFilters()">Clear filters</button></div>
+  <div class="row g-3">
+    <div class="col-sm-6 col-lg-3"><label class="form-label small">Language</label><select class="form-select" [(ngModel)]="language" name="language"><option value="">All languages</option><option *ngFor="let item of languages" [value]="item">{{item}}</option></select></div>
+    <div class="col-sm-6 col-lg-3"><label class="form-label small">Genre</label><select class="form-select" [(ngModel)]="genre" name="genre"><option value="">All genres</option><option *ngFor="let item of genres" [value]="item">{{item}}</option></select></div>
+    <div class="col-sm-6 col-lg-3"><label class="form-label small">Status</label><select class="form-select" [(ngModel)]="status" name="status"><option value="">All statuses</option><option *ngFor="let item of ['Running','Ended','To Be Determined','In Development']" [value]="item">{{item}}</option></select></div>
+    <div class="col-sm-6 col-lg-3"><label class="form-label small">Minimum rating</label><select class="form-select" [(ngModel)]="minimumRating" name="minimumRating"><option value="">Any rating</option><option value="6">6+</option><option value="7">7+</option><option value="8">8+</option><option value="9">9+</option></select></div>
+  </div>
+</div>
+
+<div *ngIf="loading" class="text-center py-5"><div class="spinner-border text-primary" role="status"></div><p class="text-secondary mt-3">Loading TV shows...</p></div>
+<div *ngIf="error && !loading" class="alert alert-danger">{{error}}</div>
+<div *ngIf="!loading && !error">
+  <p class="text-secondary">{{filteredShows.length}} show(s) found</p>
+  <div *ngIf="filteredShows.length === 0" class="alert alert-info text-center py-5"><h4>No Shows Found</h4><p class="mb-0">Try another search term or clear your filters.</p></div>
+  <div class="row g-4">
+    <div class="col-12 col-sm-6 col-lg-4 col-xl-3" *ngFor="let show of filteredShows">
+      <app-show-card [show]="show"></app-show-card>
+    </div>
+  </div>
+</div>

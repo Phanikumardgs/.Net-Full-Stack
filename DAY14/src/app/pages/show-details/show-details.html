@@ -1,0 +1,23 @@
+<div *ngIf="loading" class="text-center py-5"><div class="spinner-border text-primary"></div><p class="mt-3">Loading show details...</p></div>
+<div *ngIf="error" class="alert alert-danger">{{error}}</div>
+<section *ngIf="show as item" class="row g-4 align-items-start">
+  <div class="col-md-4"><img class="detail-poster shadow" [src]="imageUrl" [alt]="item.name"></div>
+  <div class="col-md-8">
+    <a routerLink="/shows" class="btn btn-sm btn-outline-secondary mb-3">← Back to shows</a>
+    <h1 class="fw-bold">{{item.name}}</h1>
+    <div class="d-flex flex-wrap gap-2 mb-3"><span class="badge text-bg-primary">{{item.status | showStatus}}</span><span class="badge text-bg-warning">★ {{item.rating?.average ?? 'Not rated'}}</span><span class="badge text-bg-light">{{item.rating?.average | ratingStatus}}</span></div>
+    <p class="lead" [innerHTML]="item.summary || 'No description available.'"></p>
+    <div class="card p-4 my-3">
+      <div class="row g-3">
+        <div class="col-sm-6"><span class="muted-label d-block">Language</span><strong>{{item.language || 'Not available'}}</strong></div>
+        <div class="col-sm-6"><span class="muted-label d-block">Genres</span><strong>{{item.genres | genreFormat}}</strong></div>
+        <div class="col-sm-6"><span class="muted-label d-block">Runtime</span><strong>{{(item.runtime ?? item.averageRuntime) | runtimeFormat}}</strong></div>
+        <div class="col-sm-6"><span class="muted-label d-block">Premiered</span><strong>{{item.premiered ? (item.premiered | date:'mediumDate') : 'Not available'}}</strong></div>
+        <div class="col-sm-6"><span class="muted-label d-block">Rating category</span><strong>{{item.rating?.average | ratingStatus}}</strong></div>
+        <div class="col-sm-6"><span class="muted-label d-block">Status</span><strong>{{item.status | showStatus}}</strong></div>
+      </div>
+    </div>
+    <a *ngIf="item.officialSite" class="btn btn-outline-primary me-2 mb-2" [href]="item.officialSite" target="_blank" rel="noopener">Official Website ↗</a>
+    <a class="btn btn-brand mb-2" [routerLink]="['/shows', item.id, 'episodes']">View Episodes</a>
+  </div>
+</section>
