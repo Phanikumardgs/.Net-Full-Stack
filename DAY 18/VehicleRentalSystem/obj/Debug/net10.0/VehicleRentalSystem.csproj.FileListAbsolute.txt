@@ -1,0 +1,14 @@
+D:\VehicleRentalSystem\VehicleRentalSystem\obj\Debug\net10.0\VehicleRentalSystem.GeneratedMSBuildEditorConfig.editorconfig
+D:\VehicleRentalSystem\VehicleRentalSystem\obj\Debug\net10.0\VehicleRentalSystem.AssemblyInfoInputs.cache
+D:\VehicleRentalSystem\VehicleRentalSystem\obj\Debug\net10.0\VehicleRentalSystem.AssemblyInfo.cs
+D:\VehicleRentalSystem\VehicleRentalSystem\obj\Debug\net10.0\VehicleRentalSystem.csproj.CoreCompileInputs.cache
+D:\VehicleRentalSystem\VehicleRentalSystem\bin\Debug\net10.0\VehicleRentalSystem.exe
+D:\VehicleRentalSystem\VehicleRentalSystem\bin\Debug\net10.0\VehicleRentalSystem.deps.json
+D:\VehicleRentalSystem\VehicleRentalSystem\bin\Debug\net10.0\VehicleRentalSystem.runtimeconfig.json
+D:\VehicleRentalSystem\VehicleRentalSystem\bin\Debug\net10.0\VehicleRentalSystem.dll
+D:\VehicleRentalSystem\VehicleRentalSystem\bin\Debug\net10.0\VehicleRentalSystem.pdb
+D:\VehicleRentalSystem\VehicleRentalSystem\obj\Debug\net10.0\VehicleRentalSystem.dll
+D:\VehicleRentalSystem\VehicleRentalSystem\obj\Debug\net10.0\refint\VehicleRentalSystem.dll
+D:\VehicleRentalSystem\VehicleRentalSystem\obj\Debug\net10.0\VehicleRentalSystem.pdb
+D:\VehicleRentalSystem\VehicleRentalSystem\obj\Debug\net10.0\VehicleRentalSystem.genruntimeconfig.cache
+D:\VehicleRentalSystem\VehicleRentalSystem\obj\Debug\net10.0\ref\VehicleRentalSystem.dll
